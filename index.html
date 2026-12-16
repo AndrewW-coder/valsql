@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valorant SQL Playground</title>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header>
+  <h1>Valorant <span>SQL</span> Playground</h1>
+  <div class="actions">
+    <span id="status">Loading engine…</span>
+    <button id="btn-run" class="primary" disabled title="Ctrl+Enter">▶ Run</button>
+    <button id="btn-clear">Clear</button>
+    <button id="btn-csv" disabled>Export CSV</button>
+  </div>
+</header>
+<main>
+  <aside id="schema"><input id="col-search" placeholder="Search columns…"><div id="schema-list"></div></aside>
+  <section id="work">
+    <div id="editor-wrap"><textarea id="editor" spellcheck="false" autofocus></textarea></div>
+    <div id="resbar"><span id="res-info">Ctrl+Enter to run. Select text to run only the selection.</span></div>
+    <div id="results"></div>
+  </section>
+  <aside id="side">
+    <nav><button class="tab active" data-tab="challenges">Challenges <i id="score"></i></button><button class="tab" data-tab="examples">Examples</button></nav>
+    <div id="tab-challenges" class="tabbody"></div>
+    <div id="tab-examples" class="tabbody" hidden></div>
+  </aside>
+</main>
+<script type="module" src="app.js?v=1"></script>
+</body>
+</html>
